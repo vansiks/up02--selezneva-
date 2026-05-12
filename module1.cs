@@ -6,7 +6,6 @@ namespace Module1
     {
         static void Main(string[] args)
         {
-            
             Console.WriteLine("Hello from DEVELOP branch");
         }
     }
