@@ -6,8 +6,8 @@ namespace Module1
     {
         static void Main(string[] args)
         {
-            // Версия 1.0
-            Console.WriteLine("Hello World from Module 1");
+            
+            Console.WriteLine("Hello from DEVELOP branch");
         }
     }
 }
